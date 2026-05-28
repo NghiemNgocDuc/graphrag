@@ -1,0 +1,11 @@
+[Chương I: NHỮNG QUY ĐỊNH CHUNG > Điều 6]
+
+Điều 6. Cơ sở dữ liệu đường bộ
+1. Cơ sở dữ liệu đường bộ được thiết kế, xây dựng, vận hành theo Khung kiến trúc tổng thể quốc gia số, bao gồm:
+a) Cơ sở dữ liệu về quy hoạch mạng lưới đường bộ, quy hoạch kết cấu hạ tầng đường bộ;
+b) Cơ sở dữ liệu về tình hình đầu tư, xây dựng kết cấu hạ tầng đường bộ;
+c) Cơ sở dữ liệu về kết cấu hạ tầng đường bộ đã đưa vào khai thác;
+d) Cơ sở dữ liệu thanh toán điện tử giao thông đường bộ;
+đ) Cơ sở dữ liệu về hoạt động vận tải bằng xe ô tô, trừ cơ sở dữ liệu về hành trình của phương tiện giao thông đường bộ, hình ảnh người lái xe và cơ sở dữ liệu về quản lý thời gian điều khiển phương tiện của người lái xe theo quy định của pháp luật.
+2. Cơ sở dữ liệu đường bộ được kết nối, chia sẻ với cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ và các cơ sở dữ liệu khác có liên quan.
+3. Chính phủ quy định chi tiết khoản 1 và khoản 2 Điều này; quy định việc thu thập, quản lý, khai thác thông tin trong cơ sở dữ liệu đường bộ.

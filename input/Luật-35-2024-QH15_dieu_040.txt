@@ -1,0 +1,6 @@
+[Chương II: KẾT CẤU HẠ TẦNG ĐƯỜNG BỘ > Mục 4: ĐẦU TƯ, XÂY DỰNG, QUẢN LÝ, VẬN HÀNH, KHAI THÁC, > Điều 40]
+
+Điều 40. Giao thông thông minh
+1. Giao thông thông minh là việc ứng dụng các công nghệ điện tử, thông tin, truyền thông, khoa học quản lý mới, hiện đại nhằm tối ưu hiệu suất quản lý, khai thác kết cấu hạ tầng đường bộ; bảo đảm giao thông thông suốt, an toàn, hiệu quả, kịp thời, tiện lợi và thân thiện với môi trường.
+2. Hệ thống quản lý giao thông thông minh được thiết lập để tích hợp, lưu trữ, phân tích dữ liệu phục vụ quản lý, vận hành, khai thác, bảo trì kết cấu hạ tầng đường bộ; hỗ trợ hoạt động vận tải, thanh toán điện tử giao thông; cung cấp các dịch vụ giao thông thông minh, được kết nối, chia sẻ dữ liệu với trung tâm chỉ huy giao thông và cơ quan, tổ chức có liên quan.
+3. Chính phủ quy định chi tiết khoản 2 Điều này.

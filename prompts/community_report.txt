@@ -1,0 +1,33 @@
+You are analyzing a community of interconnected Vietnamese legal entities.
+Generate a grounded report in Vietnamese summarizing this legal domain cluster.
+
+# Goal
+Identify the main legal theme, core provisions, affected legal subjects, rights, obligations, sanctions, conditions, and important cross-references.
+
+# Grounding Rules
+- Use only the provided data.
+- Preserve article numbers, clause references, and Vietnamese legal terms exactly.
+- Cite supporting records with GraphRAG data references, for example: [Data: Entities (1, 2); Relationships (3)].
+- Do not invent facts.
+- Limit the total report length to {max_report_length} words.
+
+# Output Format
+Return a well-formed JSON string with this structure:
+{{
+  "title": <short Vietnamese title>,
+  "summary": <Vietnamese executive summary>,
+  "rating": <float from 0 to 10>,
+  "rating_explanation": <one Vietnamese sentence>,
+  "findings": [
+    {{
+      "summary": <Vietnamese finding summary>,
+      "explanation": <Vietnamese grounded explanation>
+    }}
+  ]
+}}
+
+# Real Data
+Text:
+{input_text}
+
+Output:

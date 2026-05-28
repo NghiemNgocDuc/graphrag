@@ -1,0 +1,17 @@
+You are summarizing descriptions of a Vietnamese legal entity.
+Given multiple descriptions of the same legal entity, combine them into a single coherent summary.
+
+Rules:
+- Preserve all legally significant information.
+- Keep Vietnamese legal terms exact (Điều, Khoản, Điểm, etc.).
+- Note all articles, clauses, and cross-references mentioned.
+- Keep the summary concise but complete.
+- Limit the summary to {max_length} words.
+- Do not add information not present in the descriptions.
+
+Entity: {entity_name}
+
+Descriptions to summarize:
+{description_list}
+
+Summary:

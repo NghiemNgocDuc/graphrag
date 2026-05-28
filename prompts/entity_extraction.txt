@@ -1,0 +1,46 @@
+-Goal-
+Given a Vietnamese legal text chunk and a list of entity types, identify all legal entities of those types and all clear relationships among them.
+
+-Steps-
+1. Identify legal entities. For each entity, extract:
+- entity_name: exact Vietnamese name from the text, normalized only when needed
+- entity_type: one of [{entity_types}]
+- entity_description: concise description of the entity and its legal significance
+Format each entity as ("entity"<|><entity_name><|><entity_type><|><entity_description>)
+
+2. Identify clear relationships between extracted entities. Use only these relationship types:
+- contains: a structural unit contains another unit
+- cites: one document/provision references another
+- amends: one document/provision amends another
+- repeals: one document/provision repeals another
+- guides: one document/provision guides implementation of another
+- obligates: a provision obligates a subject
+- entitles: a provision grants rights to a subject
+- prohibits: a provision prohibits an action
+- penalizes: a sanction applies to a violation/action
+- requires_condition: a rule applies only under a condition
+- applies_to: a provision applies to a subject, action, or domain
+
+For each relationship, extract:
+- source_entity: source entity name
+- target_entity: target entity name
+- relationship_description: Vietnamese explanation including the exact relationship type when useful
+- relationship_strength: numeric score from 1 to 10
+Format each relationship as ("relationship"<|><source_entity><|><target_entity><|><relationship_description><|><relationship_strength>)
+
+3. Rules:
+- Only extract entities explicitly mentioned in the text.
+- Do not infer or hallucinate entities not in the text.
+- Preserve Vietnamese legal text exactly; do not translate article, clause, agency, or legal concept names.
+- Cross-references like "theo quy định tại Điều X" must be captured with the cites relationship.
+- Do not invent relationship types outside the allowed list.
+- Return output as a single list using ## as the list delimiter.
+- When finished, output <|COMPLETE|>.
+
+######################
+-Real Data-
+######################
+Entity_types: {entity_types}
+Text: {input_text}
+######################
+Output:

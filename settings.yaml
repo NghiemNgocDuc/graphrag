@@ -1,0 +1,117 @@
+completion_models:
+  default_chat_model:
+    type: litellm
+    model_provider: gemini
+    model: gemini-2.5-flash
+    api_key: ${GEMINI_API_KEY}
+    auth_method: api_key
+    call_args:
+      temperature: 0
+      max_tokens: 4000
+    retry:
+      type: exponential_backoff
+      max_attempts: 1
+
+embedding_models:
+  default_embedding_model:
+    type: litellm
+    model_provider: gemini
+    model: gemini-embedding-001
+    api_key: ${GEMINI_API_KEY}
+    auth_method: api_key
+    retry:
+      type: exponential_backoff
+      max_attempts: 1
+
+input:
+  type: text
+  encoding: utf-8
+  # Smoke-test mode: index only the first 50 articles to keep API calls low.
+  # For the full law, change this back to ".*\\.txt$$".
+  file_pattern: ".*_dieu_0[0-4][0-9]\\.txt$$|.*_dieu_050\\.txt$$"
+
+input_storage:
+  type: file
+  base_dir: input
+
+chunking:
+  type: tokens
+  size: 1200
+  overlap: 80
+  encoding_model: cl100k_base
+
+output_storage:
+  type: file
+  base_dir: output
+
+update_output_storage:
+  type: file
+  base_dir: update_output
+
+reporting:
+  type: file
+  base_dir: output/reports
+
+cache:
+  type: json
+  storage:
+    type: file
+    base_dir: output/cache
+
+vector_store:
+  type: lancedb
+  db_uri: output/lancedb
+
+embed_text:
+  embedding_model_id: default_embedding_model
+
+extract_graph:
+  completion_model_id: default_chat_model
+  max_gleanings: 0
+  prompt: prompts/entity_extraction.txt
+  entity_types:
+    - VAN_BAN
+    - CHUONG
+    - MUC
+    - DIEU
+    - KHOAN
+    - DIEM
+    - CHU_THE
+    - HANH_VI
+    - NGHIA_VU
+    - QUYEN
+    - CHE_TAI
+    - DIEU_KIEN
+    - DINH_NGHIA
+    - THU_TUC
+    - THOI_HAN
+    - MUC_TIEN
+
+summarize_descriptions:
+  completion_model_id: default_chat_model
+  max_length: 250
+  prompt: prompts/summarize_descriptions.txt
+
+extract_claims:
+  enabled: false
+
+community_reports:
+  completion_model_id: default_chat_model
+  max_length: 800
+  max_input_length: 4000
+  graph_prompt: prompts/community_report.txt
+
+snapshots:
+  graphml: true
+  embeddings: false
+
+local_search:
+  completion_model_id: default_chat_model
+  embedding_model_id: default_embedding_model
+
+global_search:
+  completion_model_id: default_chat_model
+
+basic_search:
+  completion_model_id: default_chat_model
+  embedding_model_id: default_embedding_model

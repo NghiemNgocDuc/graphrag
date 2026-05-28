@@ -1,0 +1,6 @@
+[Chương IV: VẬN TẢI ĐƯỜNG BỘ > Điều 80]
+
+Điều 80. Dịch vụ phần mềm hỗ trợ kết nối vận tải bằng xe ô tô
+1. Phần mềm hỗ trợ kết nối vận tải bằng xe ô tô là giao thức kết nối giữa đơn vị kinh doanh vận tải, người lái xe với hành khách hoặc người thuê vận tải diễn ra trong môi trường điện tử.
+2. Tổ chức, cá nhân kinh doanh vận tải bằng xe ô tô sử dụng phần mềm hỗ trợ kết nối vận tải bằng xe ô tô phải tuân thủ các quy định về kinh doanh, điều kiện kinh doanh vận tải bằng xe ô tô, pháp luật về giao dịch điện tử và quy định khác của pháp luật có liên quan.
+3. Tổ chức, cá nhân cung cấp dịch vụ phần mềm hỗ trợ kết nối vận tải bằng xe ô tô cho các đơn vị kinh doanh vận tải bằng xe ô tô phải tuân thủ quy định của pháp luật về thương mại điện tử, pháp luật về giao dịch điện tử và quy định khác của pháp luật có liên quan.

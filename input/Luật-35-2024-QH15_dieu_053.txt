@@ -1,0 +1,9 @@
+[Chương II: 1. Ứng dụng giao thông thông minh trong quản lý, vận hành, khai thác và bảo trì kết cấu hạ tầng đường cao tốc nhằm cung cấp các thông tin cần thiết cho người tham gia giao thông đường bộ; phát hiện, cảnh báo và xử lý sự cố trên đường cao tốc; theo dõi phương tiện, thu thập, quản lý và khai thác dữ liệu giao thông; > Điều 53]
+
+Điều 53. Trung tâm quản lý, điều hành giao thông tuyến đường cao tốc
+1. Trung tâm quản lý, điều hành giao thông tuyến đường cao tốc là một thành phần của hệ thống quản lý giao thông thông minh, được đầu tư đồng thời khi xây dựng đường cao tốc để phục vụ quản lý, điều hành, bảo trì cho một hoặc một số tuyến cao tốc kết nối với nhau; hỗ trợ người tham gia giao thông đường bộ.
+2. Trung tâm quản lý, điều hành giao thông tuyến đường cao tốc bao gồm:
+a) Nhà làm việc của người quản lý, vận hành đường cao tốc; các cơ sở hạ tầng, công trình dân dụng phục vụ quản lý, điều hành và lắp đặt các thiết bị công nghệ; các công trình hạ tầng kỹ thuật cần thiết khác; hệ thống thiết bị công nghệ để lưu trữ, phân tích, xử lý dữ liệu, hiển thị thông tin về tình hình giao thông trên tuyến hoặc một số tuyến cao tốc kết nối với nhau;
+b) Cơ sở hạ tầng phục vụ làm việc của lực lượng Cảnh sát giao thông thực thi nhiệm vụ bảo đảm trật tự, an toàn giao thông trên đường cao tốc;
+c) Thiết bị lắp đặt dọc tuyến đường cao tốc bao gồm các hệ thống thiết bị công nghệ để thu thập thông tin phục vụ việc quản lý, vận hành, khai thác, bảo trì, bảo vệ kết cấu hạ tầng đường bộ, cung cấp thông tin cho người tham gia giao thông đường bộ, phương tiện giao thông thông minh.
+3. Chi phí quản lý, vận hành và bảo trì trung tâm quản lý, điều hành giao thông tuyến đường cao tốc được tính trong chi phí quản lý, vận hành, khai thác, bảo trì và bảo vệ công trình đường cao tốc.

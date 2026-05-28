@@ -1,0 +1,20 @@
+[Chương II: 1. Ứng dụng giao thông thông minh trong quản lý, vận hành, khai thác và bảo trì kết cấu hạ tầng đường cao tốc nhằm cung cấp các thông tin cần thiết cho người tham gia giao thông đường bộ; phát hiện, cảnh báo và xử lý sự cố trên đường cao tốc; theo dõi phương tiện, thu thập, quản lý và khai thác dữ liệu giao thông; > Điều 54]
+
+Điều 54. Thông tin phục vụ quản lý, sử dụng, vận hành, khai thác đường cao tốc
+1. Thông tin phục vụ quản lý, sử dụng, vận hành, khai thác đường cao tốc bao gồm thông tin cố định, thông tin thay đổi được kết nối với trung tâm quản lý, điều hành giao thông tuyến đường cao tốc để điều hành giao thông.
+2. Thông tin cố định trên đường cao tốc bao gồm các thông tin trên các công trình báo hiệu đường bộ, trừ thông tin quy định tại điểm d khoản 3 Điều này.
+3. Thông tin thay đổi bao gồm:
+a) Thông tin điều chỉnh tổ chức giao thông trong một thời gian nhất định phục vụ sửa chữa, bảo trì công trình; thực hiện bảo đảm trật tự, an toàn giao thông đường bộ;
+b) Thông tin về tình hình giao thông trên đường cao tốc; thông tin về vị trí, thời gian xảy ra tai nạn giao thông đường bộ, ùn tắc giao thông, sự cố công trình, sự cố cháy, nổ, vị trí sửa chữa, bảo trì công trình;
+c) Thông tin thời tiết, sự kiện thiên tai ảnh hưởng đến giao thông;
+d) Hiệu lệnh của người chỉ huy, điều khiển giao thông, thông tin trên đèn tín hiệu giao thông, thông tin trên biển báo điện tử và các thông tin khác.
+4. Hình thức hiển thị thông tin thay đổi phục vụ người tham gia giao thông đường bộ được quy định như sau:
+a) Thông tin quy định tại khoản 3 Điều này có thể được đăng tải trên radio, báo điện tử và các phương tiện truyền thông khác được phép hoạt động;
+b) Thông tin tại điểm a khoản 3 Điều này phải được thực hiện trên biển báo hiệu đường bộ, biển báo hiệu tạm thời;
+c) Hệ thống biển báo điện tử đã lắp đặt trên các tuyến đường có thể hiển thị một số thông tin quy định tại khoản 3 Điều này;
+d) Thông tin do người quản lý, sử dụng đường cao tốc cung cấp theo hình thức trực tiếp, điện thoại, thư điện tử và các nền tảng mạng công nghệ thông tin cho người tham gia giao thông đường bộ và các đối tượng liên quan.
+5. Việc cung cấp, tiếp nhận, khai thác, sử dụng thông tin được quy định như sau:
+a) Người quản lý, sử dụng đường cao tốc có trách nhiệm cung cấp các thông tin quy định tại khoản 2, các điểm a, b và c khoản 3 Điều này cho trung tâm quản lý, điều hành giao thông tuyến đường cao tốc, Cảnh sát giao thông và các phương tiện truyền thông quy định tại điểm a khoản 4 Điều này;
+b) Cảnh sát giao thông cung cấp thông tin về tình hình tai nạn giao thông đường bộ, chỉ huy điều hành giao thông cho trung tâm quản lý, điều hành giao thông tuyến đường cao tốc, người quản lý, sử dụng đường cao tốc và các phương tiện truyền thông quy định tại điểm a khoản 4 Điều này;
+c) Tổ chức được giao bảo trì đường cao tốc cung cấp thông tin tình hình giao thông, tai nạn giao thông đường bộ, tình trạng hư hỏng, sự cố công trình, các vị trí đang thực hiện bảo trì và các thông tin cần thiết khác cho trung tâm quản lý, điều hành giao thông tuyến đường cao tốc, Cảnh sát giao thông, người quản lý, sử dụng đường cao tốc;
+d) Việc cung cấp thông tin tại các điểm a, b và c khoản này phải bảo đảm chính xác, kịp thời, được lưu giữ, bảo quản tại trung tâm quản lý, điều hành giao thông tuyến đường cao tốc.
